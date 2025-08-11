@@ -1,0 +1,6 @@
+{
+  "name": "rk4-gui",
+  "version-string": "0.1.0",
+  "dependencies": ["sdl2", "imgui", "implot"],
+  "builtin-baseline": "8f28427e139dc155faa17ce0055dd612019866ba"
+}
