@@ -93,3 +93,6 @@ build/**/*
 # lib/*
 # bin/*
 # test/test_runner
+
+## vcpkg
+vcpkg_installed/
